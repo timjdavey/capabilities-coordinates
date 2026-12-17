@@ -1,9 +1,9 @@
 ---
 type: Overview
-title: Motivation
+title: Background
 description: Why this project exists. Experts bring the same hammer to every problem, and people and AI agents both need a shared way to name the kind of problem in front of them.
 ---
-# Motivation
+# Background
 
 > "If all you have is a hammer, everything looks like a nail." [Maslow's law of the instrument](https://en.wikipedia.org/wiki/Law_of_the_instrument)
 
