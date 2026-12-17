@@ -1,7 +1,7 @@
 ---
 okf_version: "0.2"
 ---
-# The Shape of a Problem
+# Capability Coordinates
 
 * [Overview](README.md) - What the project is and how to reference and tag the axes.
 * [Safety](SAFETY.md) - Why the project exists. We can't see the whole of what an AI model can do, testing every skill in every industry won't fix it, and mapping benchmarks and oversight onto the axes could show where we aren't testing or watching.

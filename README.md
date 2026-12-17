@@ -1,11 +1,11 @@
 ---
 type: Overview
-title: The Shape of a Problem
+title: Capability Coordinates
 description: A coordinate system for capabilities, built from the axes in a century of frameworks on the shape of a problem, so we can map what AI models can do and see where benchmarks and oversight fall short.
 ---
 <div align="center">
 
-# The Shape of a Problem
+# Capability Coordinates
 
 **A coordinate system for capabilities.**
 
@@ -120,4 +120,4 @@ By pinning these axes down, we can also create a structured catalog for automate
 
 ## Licence
 
-The writing in this repo is under [CC BY 4.0](LICENCE). You can copy, adapt and build on it for any purpose, including commercial work and training models, as long as you credit [The Shape of a Problem by Tim Davey](https://github.com/timjdavey/problem-shape). You don't need to credit anyone just to tag a task with the end labels. Quotes and the works we link to keep their owners' terms.
+The writing in this repo is under [CC BY 4.0](LICENCE). You can copy, adapt and build on it for any purpose, including commercial work and training models, as long as you credit [Capability Coordinates by Tim Davey](https://github.com/timjdavey/capabilities-coordinates). You don't need to credit anyone just to tag a task with the end labels. Quotes and the works we link to keep their owners' terms.
