@@ -1,14 +1,13 @@
 ---
 type: Overview
 title: The Shape of a Problem
-description: A shared vocabulary for the shape of a problem, built from a century of frameworks, so people and AI models can tell what kind of expert a task needs.
+description: A coordinate system for capabilities, built from the axes in a century of frameworks on the shape of a problem, so we can map what AI models can do and see where benchmarks and oversight fall short.
 ---
 <div align="center">
 
 # The Shape of a Problem
 
-**A shared vocabulary for the shape of problems, so people and AI models
-can tell what kind of expert a task needs.**
+**A coordinate system for capabilities.**
 
 [![Open Knowledge Format](https://img.shields.io/badge/format-OKF-lightgrey?style=flat-square)](https://okf.md) [![Axes](https://img.shields.io/badge/axes-50-blue?style=flat-square)](axes/index.md) [![Frameworks](https://img.shields.io/badge/frameworks-104-blue?style=flat-square)](frameworks/index.md) [![Licence](https://img.shields.io/badge/licence-CC%20BY%204.0-lightgrey?style=flat-square)](LICENCE)
 
@@ -48,7 +47,7 @@ Splitting tasks this way also gives us a concrete way to see where we need stron
 
 ## Why the vocabulary needs pinning down
 
-Frameworks are slippy it's easy for their meaning to drift. This is particularly true when theres many axes bundled into a single concept. When a problem is defined by a bunch of "OR" things it _could_ be invites people to add to that definition over time. Because those observations and axis need a home, so it's natural people add them to concepts which _feel_ the same.
+Frameworks are slippery, and it's easy for their meaning to drift. This is particularly true when there are many axes bundled into a single concept. When a problem is defined by a bunch of "OR" things it _could_ be, it invites people to add to that definition over time. Those observations and axes need a home, so it's natural for people to add them to concepts which _feel_ the same.
 
 | Term | First meant | Later stretched to | Axes it feeds |
 |---|---|---|---|
@@ -59,7 +58,7 @@ Frameworks are slippy it's easy for their meaning to drift. This is particularly
 
 ## The five groups
 
-We've grouped the axis for sanity using Russell and Norvig's [task environment properties](frameworks/1995-task-environment-properties.md). These aren't strict boundaries but their categories is a really great start.
+We've grouped the axes for sanity using Russell and Norvig's [task environment properties](frameworks/1995-task-environment-properties.md). These aren't strict boundaries but their categories are a really great start.
 
 | Group | The question it asks | Sets |
 |---|---|---|
@@ -117,7 +116,7 @@ In 2025 [METR](https://arxiv.org/abs/2503.14499) scored its tasks on 16 "messine
 
 We'd like to run the same kind of test with these axes. So far we pulled together a [scratch proof of concept](experiments/metr/README.md). However, note this was built by Claude and it has not been reviewed by a human in depth yet. So please don't put much trust in its results or its design. This is still at the idea stage, and a fuller, properly reviewed study is planned very soon.
 
-By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks. [Targeted oversight](SAFETY.md#targeted-oversight) says more.
+By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks. [Targeted oversight](SAFETY.md#targeted-oversight) says more.
 
 ## Licence
 
