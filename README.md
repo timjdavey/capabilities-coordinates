@@ -16,21 +16,27 @@ can tell what kind of expert a task needs.**
 
 <br>
 
-## What is this?
+## The goal of this repo
 
-We can't see the whole of what an AI model can do. We only know it has a skill once someone builds a test for it, and testing every skill in every industry is hopeless. But capability tends to leap at a kind of problem, not at an industry. So if we can describe the shape of a problem, we can map which shapes we've tested, see where we're blind and match oversight to what's at stake. The [safety](SAFETY.md) page makes the full case.
+The space of AI capability is enormous and fast moving. We try to map that capability by sampling via benchmarks, but it's well known that the sample space is biased. The are a few attempts (like [CRUX](https://cruxevals.com)) which deliberately try to sample away from the norm. However we don't yet have a good map of the space of possible samples, let alone how clustered our current samples are.
 
-The same map could help with the spiky frontier of AI performance. We know agents are exceptionally good at some tasks and poor at others, but predicting which still seems like a dark art. Placing a task on the map would show which spikes it lines up with.
+This is an extremely real [safety issue](SAFETY.md). Take AIxBio as an example, there are some narrow capabilities like protein design; nuanced tacit capabilities like knowing how to run a wet-lab; and broader based skills around experimental taste and analysis. When securing our future against possible misuse we need to be targetted in our resources, so knowing what AI is capable of in terms specific skills and forecasting that is vital.
 
-It isn't only AI. [We've seen](BACKGROUND.md) experts tend to get good at one kind of problem then bring those tools to all problems they encounter. There's no one right method for every problem ([no free lunch](frameworks/1997-no-free-lunch.md)), so the first job is for us to break down what ways problems can differ. Then we can start to map what works for what problems. Economists, planners, psychologists and computer scientists have all come up with various frameworks for spotting differences based on their industry. But each in their own words and with no map.
+We need to do a form of principle component analysis on all capabilities. This gives us a coordinate system to apply all benchmark data against.
 
-This repo is an attempt to tease out the traits which underpin those frameworks. So we can build a joint consistent vocabulary.
+Then we can more objectively map capability trends by axes across industry. To give safety teams working in say Bio more data to work with.
 
-## A quick taste
+This has been a known problem in [human expertise](BACKGROUND.md) for decades but previous attempts to solve it has been [piecemeal](BACKGROUND.md#Attempts-to-make-sense-of-this) with frameworks such as Cynefin. Each [framework](frameworks/index.md) tends to bundle a number of unique axes together and only cover a small fraction of them.
+
+This repo is an attempt to create a unified coordinate system of each of those axes. So that we can start benchmarking appropriately.
+
+## An example
 
 In 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers at training out failures like deception and sycophancy, because each failure had a benchmark to score against. The UK AI Security Institute had [already warned](https://arxiv.org/abs/2605.06390) that this only works on "crisp" tasks, where success is [verifiable](axes/verifiable-vs-unverifiable.md), and that most safety work isn't like that. Anthropic's paper agrees, "Without benchmarks, AARs have nothing to hill-climb against", and its title went from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures". This is likely true for more axes than just verifiability.
 
-People fall into the same trap. Treating a heart attack is two problems in one task.
+## Also useful for AI rollout and oversight design
+
+[Studies have shown](BACKGROUND.md) that human doctors fall into the same trap. There are multiple problem types within a single task, yet they approach them using the same techniques. This is a system design failure and as we roll out AI, we need to appropriately break tasks down to set up AI up for success and avoid [potentially life altering](BACKGROUND.md#problem-blindness) downsides.
 
 | Axis | Putting in the stent | Deciding whether to |
 |---|---|---|
@@ -38,7 +44,8 @@ People fall into the same trap. Treating a heart attack is two problems in one t
 | [Verifiable vs unverifiable](axes/verifiable-vs-unverifiable.md) | **Verifiable.** The scan shows whether blood flows | **Unverifiable.** You can't check whether this patient would have lived without it |
 | [Explicit vs tacit know-how](axes/explicit-vs-tacit-know-how.md) | **Tacit.** The skill lives in trained hands | **Explicit.** Trial data and risk scores can be written down |
 
-We've seen cardiologists trained to trust their gut on the procedure brought the same gut to the decision, and their patients did worse for it. The [background](BACKGROUND.md#problem-blindness) tells the full story.
+This also gives us a concrete bed to target where we need better oversight controls.
+
 
 ## Why the vocabulary needs pinning down
 
