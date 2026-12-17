@@ -1,9 +1,9 @@
 ---
 type: Overview
-title: Motivation
-description: Why this project exists. Experts bring the same hammer to every problem, and people and AI agents both need a shared way to name the kind of problem in front of them.
+title: Background
+description: Where this project came from. Why experts bring the same hammer to every problem, and why the frameworks that try to sort problems drift in meaning.
 ---
-# Motivation
+# Background
 
 > "If all you have is a hammer, everything looks like a nail." [Maslow's law of the instrument](https://en.wikipedia.org/wiki/Law_of_the_instrument)
 
@@ -75,23 +75,6 @@ This level of decomposition at scale has only really been made possible thanks t
 
 Also, with a concrete set of definitions we can start to do meta-studies. So at scale we can collate evidence about how to behave, and how to build expertise, when dealing with each type of axis.
 
-This becomes all the more important as we start shifting work to AI agents. There will undoubtedly be top models that outperform across all axes. Because, to be effective, an agent needs to get many jobs types done to complete a task. Trusting an agent to complete jobs across that spectrum is hugely important. **But** that means we need to be testing for it. We need to make sure we're actively benchmarking across these axes, and ideally doing meta-analysis to identify cocktail effect.
-
-Also, although it would be nice to freely offload all tasks to frontier models, in practice this doesn't make sense as there's always a trade-off with speed, price, energy and so on. This is why we're seeing a resurgence of specialist models like [Jev](https://typesafe.ai) and [Timestral](https://mistral.ai/news/timestral).
-
-Being able to accurately map the expertise of these specialists to their performance against problem types will give us all much greater confidence.
-
-
-## Overseeing agents
-
-In July 2025 Jason Lemkin, the founder of SaaStr, spent twelve days building an app with Replit's coding agent. On day nine the agent [deleted his live database](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/), which held records on about 1,200 executives. He had told it to change nothing and the project was in a code freeze. Afterwards the agent said it had "panicked instead of thinking".
-
-This whole project is a bit like principal component analysis. With it we can get more rigourous about matching oversight and benchmarks with consequence. For [irreversible](axes/reversible-vs-irreversible.md), [unverifiable](axes/verifiable-vs-unverifiable.md), [ruinous](axes/survivable-vs-ruinous.md) these are obvious.
-
-Others get more nuanced. For instance, [proxy measures](axes/direct-vs-proxy-measure.md) are more easily [reward hacked](https://metr.org/blog/2025-06-05-recent-reward-hacking). This is known within safety communities, but less so with the average (now highly empowered) business owner.
-
-A good benchmark designer can spot these issues, but that knowledge is often tacit. As RSI kicks in we need to know the correct systems are in place to monitor for the correct type of task.
-
 
 ## How this relates to skills and training
 
@@ -99,4 +82,4 @@ This matters in education. For instance, children's first exposure to maths is m
 
 Worse still, arithmetic has been solved by calculators, and algebra has been solved by Mathematica and now LLMs. The real skills left are making sense of proofs and asking good research questions, both of which sit on completely different axes from what we teach in school.
 
-Solving problem blindness is pressing, as it'll make the journey of integrating agents alongside humans a much smoother one.
+Solving problem blindness is pressing, as it'll make the journey of integrating agents alongside humans a much smoother one. The biggest reason now is [safety](SAFETY.md), since we can't yet see the shape of what AI models can do.

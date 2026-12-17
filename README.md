@@ -1,14 +1,13 @@
 ---
 type: Overview
-title: The Shape of a Problem
-description: A shared vocabulary for the shape of a problem, built from a century of frameworks, so people and AI models can tell what kind of expert a task needs.
+title: Capability Coordinates
+description: A coordinate system for capabilities. Bootstrapped from the axes present in a century of frameworks and mental models. So we can map where we are under sampling benchmarks and oversight.
 ---
 <div align="center">
 
-# The Shape of a Problem
+# Capability Coordinates
 
-**A shared vocabulary for the shape of problems, so people and AI models
-can tell what kind of expert a task needs.**
+**A coordinate system for capabilities.**
 
 [![Open Knowledge Format](https://img.shields.io/badge/format-OKF-lightgrey?style=flat-square)](https://okf.md) [![Axes](https://img.shields.io/badge/axes-50-blue?style=flat-square)](axes/index.md) [![Frameworks](https://img.shields.io/badge/frameworks-104-blue?style=flat-square)](frameworks/index.md) [![Licence](https://img.shields.io/badge/licence-CC%20BY%204.0-lightgrey?style=flat-square)](LICENCE)
 
@@ -16,15 +15,25 @@ can tell what kind of expert a task needs.**
 
 <br>
 
-## What is this?
+## The goal of this repo
 
-[We've seen](MOTIVATION.md) experts and AI models tend to get good at one kind of problem then bring those tools to all problems they encounter. There's no one right method for every problem ([no free lunch](frameworks/1997-no-free-lunch.md)), so the first job is for us to break down what ways problems can differ. Then we can start to map what works for what problems. Economists, planners, psychologists and computer scientists have all come up with various frameworks for spotting differences based on their industry. But each in their own words and with no map.
+The space of AI capability is enormous and fast moving. We try to map that capability by sampling it with benchmarks, but it's well known that benchmarks are a biased sample. There are a few efforts, like [CRUX](https://cruxevals.com), that test long, real-world tasks that benchmarks can't grade. However we don't yet have a good map of the space of possible samples, let alone how clustered our current samples are.
 
-This repo is an attempt to tease out the traits which underpin those frameworks. So we can build a joint consistent vocabulary.
+This is an extremely real [safety issue](SAFETY.md). Take AI and biology. There are narrow capabilities like protein design, tacit ones like knowing how to run a wet lab, and broader skills like experimental taste and analysis. To guard against misuse we need to target our resources, so knowing what AI can do in terms of specific skills, and forecasting it, is vital.
 
-The hope is that it might also help map the spiky frontier of AI performance. We know agents are exceptionally good at some tasks and poor at others, but predicting which still seems like a dark art. If we can describe the shape of a problem, we can start to see which spikes it lines up with.
+We need to do a form of principal component analysis on all capabilities. This gives us a coordinate system to plot all benchmark data against. Then we can map capability trends by axis across industries more objectively, giving safety teams in, say, biology more data to work with.
 
-## A quick taste
+The same gap, with no shared map of problem types, has been known in [human expertise](BACKGROUND.md) for decades. But previous attempts to fill it have been [piecemeal](BACKGROUND.md#attempts-to-make-sense-of-this), with frameworks such as Cynefin. Each [framework](frameworks/index.md) tends to bundle several distinct axes together, and covers only a small fraction of all the axes.
+
+This repo is an attempt to create a unified coordinate system from those axes, so that we can start benchmarking appropriately.
+
+## An example
+
+In 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers at training out failures like deception and sycophancy, because each failure had a benchmark to score against. The UK AI Security Institute had [already warned](https://arxiv.org/abs/2605.06390) that this only works on "crisp" tasks, where success is [verifiable](axes/verifiable-vs-unverifiable.md), and that most safety work isn't like that. Anthropic's paper agrees, "Without benchmarks, AARs have nothing to hill-climb against", and its title went from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures". This is likely true for more axes than just verifiability.
+
+## Rollout and oversight
+
+A [2015 study](BACKGROUND.md#problem-blindness) found that cardiologists fall into the same trap. There are several problem types within a single task, yet they tackle them all with the same techniques. This is a system design failure. As we roll out AI, we need to break tasks down properly, to set AI up for success and avoid potentially life-altering downsides.
 
 Treating a heart attack is two problems in one task.
 
@@ -34,13 +43,11 @@ Treating a heart attack is two problems in one task.
 | [Verifiable vs unverifiable](axes/verifiable-vs-unverifiable.md) | **Verifiable.** The scan shows whether blood flows | **Unverifiable.** You can't check whether this patient would have lived without it |
 | [Explicit vs tacit know-how](axes/explicit-vs-tacit-know-how.md) | **Tacit.** The skill lives in trained hands | **Explicit.** Trial data and risk scores can be written down |
 
-We've seen cardiologists trained to trust their gut on the procedure brought the same gut to the decision, and their patients did worse for it. The [motivation](MOTIVATION.md#problem-blindness) tells the full story.
-
-Also in 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers at training out failures like deception and sycophancy, because each failure had a benchmark to score against. The UK AI Security Institute had [already warned](https://arxiv.org/abs/2605.06390) that this only works on "crisp" tasks, where success is [verifiable](axes/verifiable-vs-unverifiable.md), and that most safety work isn't like that. Anthropic's paper agrees, "Without benchmarks, AARs have nothing to hill-climb against", and its title went from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures". This is likely true for more axes than just verifiability.
+Splitting tasks this way also gives us a concrete way to see where we need stronger oversight.
 
 ## Why the vocabulary needs pinning down
 
-Frameworks are slippy it's easy for their meaning to drift. This is particularly true when theres many axes bundled into a single concept. When a problem is defined by a bunch of "OR" things it _could_ be invites people to add to that definition over time. Because those observations and axis need a home, so it's natural people add them to concepts which _feel_ the same.
+Frameworks are slippery, and it's easy for their meaning to drift. This is particularly true when there are many axes bundled into a single concept. When a problem is defined by a bunch of "OR" things it _could_ be, it invites people to add to that definition over time. Those observations and axes need a home, so it's natural for people to add them to concepts which _feel_ the same.
 
 | Term | First meant | Later stretched to | Axes it feeds |
 |---|---|---|---|
@@ -51,7 +58,7 @@ Frameworks are slippy it's easy for their meaning to drift. This is particularly
 
 ## The five groups
 
-We've grouped the axis for sanity using Russell and Norvig's [task environment properties](frameworks/1995-task-environment-properties.md). These aren't strict boundaries but their categories is a really great start.
+We've grouped the axes for sanity using Russell and Norvig's [task environment properties](frameworks/1995-task-environment-properties.md). These aren't strict boundaries but their categories are a really great start.
 
 | Group | The question it asks | Sets |
 |---|---|---|
@@ -65,7 +72,7 @@ We've grouped the axis for sanity using Russell and Norvig's [task environment p
 
 Link to the axis page, like [`axes/thin-vs-fat-tails.md`](axes/thin-vs-fat-tails.md). Names still change as we find better words, and a renamed page moves to its new path.
 
-To tag a task, write the end labels in lower case with hyphens. No two ends share a label, so `fat-tails` can only mean one end of one axis. Here is the heart attack from the quick taste.
+To tag a task, write the end labels in lower case with hyphens. No two ends share a label, so `fat-tails` can only mean one end of one axis. Here is the heart attack from [above](#rollout-and-oversight).
 
 ```text
 Putting in the stent    immediate-feedback, verifiable, tacit-know-how
@@ -76,7 +83,8 @@ Deciding whether to     delayed-feedback, unverifiable, explicit-know-how
 
 ```text
 README.md                    this page
-MOTIVATION.md                why the project exists, and what we mean by "problem blindness"
+SAFETY.md                    why the project exists: we can't see all an AI model can do, and how the axes could help
+BACKGROUND.md                where the project came from, and what we mean by "problem blindness"
 CONTRIBUTING.md              how to add, name and rename pages
 index.md                     the Open Knowledge Format index of the whole project
 log.md                       big changes, newest first
@@ -108,8 +116,8 @@ In 2025 [METR](https://arxiv.org/abs/2503.14499) scored its tasks on 16 "messine
 
 We'd like to run the same kind of test with these axes. So far we pulled together a [scratch proof of concept](experiments/metr/README.md). However, note this was built by Claude and it has not been reviewed by a human in depth yet. So please don't put much trust in its results or its design. This is still at the idea stage, and a fuller, properly reviewed study is planned very soon.
 
-By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks.
+By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks. [Targeted oversight](SAFETY.md#targeted-oversight) says more.
 
 ## Licence
 
-The writing in this repo is under [CC BY 4.0](LICENCE). You can copy, adapt and build on it for any purpose, including commercial work and training models, as long as you credit [The Shape of a Problem by Tim Davey](https://github.com/timjdavey/problem-shape). You don't need to credit anyone just to tag a task with the end labels. Quotes and the works we link to keep their owners' terms.
+The writing in this repo is under [CC BY 4.0](LICENCE). You can copy, adapt and build on it for any purpose, including commercial work and training models, as long as you credit [Capability Coordinates by Tim Davey](https://github.com/timjdavey/capabilities-coordinates). You don't need to credit anyone just to tag a task with the end labels. Quotes and the works we link to keep their owners' terms.
