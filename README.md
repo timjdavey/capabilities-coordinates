@@ -1,7 +1,7 @@
 ---
 type: Overview
 title: Capability Coordinates
-description: A coordinate system for capabilities, built from the axes in a century of frameworks on the shape of a problem, so we can map what AI models can do and see where benchmarks and oversight fall short.
+description: A coordinate system for capabilities. Bootstrapped from the axes present in a century of frameworks and mental models. So we can map where we are under sampling benchmarks and oversight.
 ---
 <div align="center">
 
