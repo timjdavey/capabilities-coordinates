@@ -7,7 +7,7 @@ description: The main reason for the project. We can't see the whole of what an 
 
 ## Seeing what a model can do
 
-One of the biggest issues with AI is that we don't know its capability space. We can sample the space, but knowing comprehen
+One of the biggest issues with AI is that we don't know its capability space. We can sample the space, but knowing it comprehensively is extremely hard. That's bad for opportunity cost, but devastating for safety.
 
 In November 2022 Jack Clark, a co-founder of Anthropic, [pointed out](https://jack-clark.net/2022/11/28/import-ai-310-alphazero-learned-chess-like-humans-learn-chess-capability-emergence-in-language-models-demoscene-ai/) that we only know a model has picked up a new skill because someone built a test for it. "What about all the capabilities we don't know about because we haven't thought to test for them?" In January 2025 he [wrote up](https://importai.substack.com/p/import-ai-397-deepseek-means-ai-proliferation) one of them. A general language model, with no biology training, could improve protein sequences. Peter Barnett and Lisa Thiergart at MIRI [put it more sharply](https://arxiv.org/abs/2412.08653): "Evaluations cannot establish upper bounds on AI system capabilities, because they do not provide strong evidence about the lack of capabilities." A failed test only tells you the model didn't do it this time.
 
@@ -15,7 +15,7 @@ Think of AI and biology. To know how someone could use AI to cause harm, you'd n
 
 The obvious fix is to test every capability in every industry. But that's insane. Each industry has thousands of tasks, and the grid of industry by skill grows far faster than anyone can sample it. Worse, most of that grid is context. Capability tends to leap at a skill, not at an industry.
 
-The protein result is a good example. The model was never taught biology. It already knew how to search for a better answer when each guess gets a score straight back and that skill transfers.
+The protein result is a good example. The model was never taught biology. It already knew how to search for a better answer when each guess gets a score straight back, and that skill transfers. A skill, in our terms, is a shape of problem: here a [verifiable](axes/verifiable-vs-unverifiable.md) one with [immediate feedback](axes/immediate-vs-delayed-feedback.md).
 
 So we think the work comes in three steps.
 
@@ -26,7 +26,7 @@ So we think the work comes in three steps.
 Concretely mapping capabilities across domains will help create density, and show clearly where we're missing coverage.
 
 
-## Targetted oversight
+## Targeted oversight
 
 In July 2025 Jason Lemkin, the founder of SaaStr, spent twelve days building an app with Replit's coding agent. On day nine the agent [deleted his live database](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/), which held records on about 1,200 executives. He had told it to change nothing and the project was in a code freeze. Afterwards the agent said it had "panicked instead of thinking".
 

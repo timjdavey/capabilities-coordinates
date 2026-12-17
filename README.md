@@ -18,25 +18,25 @@ can tell what kind of expert a task needs.**
 
 ## The goal of this repo
 
-The space of AI capability is enormous and fast moving. We try to map that capability by sampling via benchmarks, but it's well known that the sample space is biased. The are a few attempts (like [CRUX](https://cruxevals.com)) which deliberately try to sample away from the norm. However we don't yet have a good map of the space of possible samples, let alone how clustered our current samples are.
+The space of AI capability is enormous and fast moving. We try to map that capability by sampling it with benchmarks, but it's well known that benchmarks are a biased sample. There are a few efforts, like [CRUX](https://cruxevals.com), that test long, real-world tasks that benchmarks can't grade. However we don't yet have a good map of the space of possible samples, let alone how clustered our current samples are.
 
-This is an extremely real [safety issue](SAFETY.md). Take AIxBio as an example, there are some narrow capabilities like protein design; nuanced tacit capabilities like knowing how to run a wet-lab; and broader based skills around experimental taste and analysis. When securing our future against possible misuse we need to be targetted in our resources, so knowing what AI is capable of in terms specific skills and forecasting that is vital.
+This is an extremely real [safety issue](SAFETY.md). Take AI and biology. There are narrow capabilities like protein design, tacit ones like knowing how to run a wet lab, and broader skills like experimental taste and analysis. To guard against misuse we need to target our resources, so knowing what AI can do in terms of specific skills, and forecasting it, is vital.
 
-We need to do a form of principle component analysis on all capabilities. This gives us a coordinate system to apply all benchmark data against.
+We need to do a form of principal component analysis on all capabilities. This gives us a coordinate system to plot all benchmark data against. Then we can map capability trends by axis across industries more objectively, giving safety teams in, say, biology more data to work with.
 
-Then we can more objectively map capability trends by axes across industry. To give safety teams working in say Bio more data to work with.
+The same gap, with no shared map of problem types, has been known in [human expertise](BACKGROUND.md) for decades. But previous attempts to fill it have been [piecemeal](BACKGROUND.md#attempts-to-make-sense-of-this), with frameworks such as Cynefin. Each [framework](frameworks/index.md) tends to bundle several distinct axes together, and covers only a small fraction of all the axes.
 
-This has been a known problem in [human expertise](BACKGROUND.md) for decades but previous attempts to solve it has been [piecemeal](BACKGROUND.md#Attempts-to-make-sense-of-this) with frameworks such as Cynefin. Each [framework](frameworks/index.md) tends to bundle a number of unique axes together and only cover a small fraction of them.
-
-This repo is an attempt to create a unified coordinate system of each of those axes. So that we can start benchmarking appropriately.
+This repo is an attempt to create a unified coordinate system from those axes, so that we can start benchmarking appropriately.
 
 ## An example
 
 In 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers at training out failures like deception and sycophancy, because each failure had a benchmark to score against. The UK AI Security Institute had [already warned](https://arxiv.org/abs/2605.06390) that this only works on "crisp" tasks, where success is [verifiable](axes/verifiable-vs-unverifiable.md), and that most safety work isn't like that. Anthropic's paper agrees, "Without benchmarks, AARs have nothing to hill-climb against", and its title went from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures". This is likely true for more axes than just verifiability.
 
-## Also useful for AI rollout and oversight design
+## Rollout and oversight
 
-[Studies have shown](BACKGROUND.md) that human doctors fall into the same trap. There are multiple problem types within a single task, yet they approach them using the same techniques. This is a system design failure and as we roll out AI, we need to appropriately break tasks down to set up AI up for success and avoid [potentially life altering](BACKGROUND.md#problem-blindness) downsides.
+A [2015 study](BACKGROUND.md#problem-blindness) found that cardiologists fall into the same trap. There are several problem types within a single task, yet they tackle them all with the same techniques. This is a system design failure. As we roll out AI, we need to break tasks down properly, to set AI up for success and avoid potentially life-altering downsides.
+
+Treating a heart attack is two problems in one task.
 
 | Axis | Putting in the stent | Deciding whether to |
 |---|---|---|
@@ -44,8 +44,7 @@ In 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28
 | [Verifiable vs unverifiable](axes/verifiable-vs-unverifiable.md) | **Verifiable.** The scan shows whether blood flows | **Unverifiable.** You can't check whether this patient would have lived without it |
 | [Explicit vs tacit know-how](axes/explicit-vs-tacit-know-how.md) | **Tacit.** The skill lives in trained hands | **Explicit.** Trial data and risk scores can be written down |
 
-This also gives us a concrete bed to target where we need better oversight controls.
-
+Splitting tasks this way also gives us a concrete way to see where we need stronger oversight.
 
 ## Why the vocabulary needs pinning down
 
@@ -74,7 +73,7 @@ We've grouped the axis for sanity using Russell and Norvig's [task environment p
 
 Link to the axis page, like [`axes/thin-vs-fat-tails.md`](axes/thin-vs-fat-tails.md). Names still change as we find better words, and a renamed page moves to its new path.
 
-To tag a task, write the end labels in lower case with hyphens. No two ends share a label, so `fat-tails` can only mean one end of one axis. Here is the heart attack from the quick taste.
+To tag a task, write the end labels in lower case with hyphens. No two ends share a label, so `fat-tails` can only mean one end of one axis. Here is the heart attack from [above](#rollout-and-oversight).
 
 ```text
 Putting in the stent    immediate-feedback, verifiable, tacit-know-how
@@ -118,7 +117,7 @@ In 2025 [METR](https://arxiv.org/abs/2503.14499) scored its tasks on 16 "messine
 
 We'd like to run the same kind of test with these axes. So far we pulled together a [scratch proof of concept](experiments/metr/README.md). However, note this was built by Claude and it has not been reviewed by a human in depth yet. So please don't put much trust in its results or its design. This is still at the idea stage, and a fuller, properly reviewed study is planned very soon.
 
-By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks. [Overseeing agents](SAFETY.md#overseeing-agents) says more.
+By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks. [Targeted oversight](SAFETY.md#targeted-oversight) says more.
 
 ## Licence
 

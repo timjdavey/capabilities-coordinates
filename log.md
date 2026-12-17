@@ -2,8 +2,8 @@
 
 ## 2026-12-17
 
-* **Update**: Safety is now the main reason for the project, so Motivation became [Background](/BACKGROUND.md). It keeps the human stories, the hammer, the cardiologists and LTCM. Its sections on overseeing agents and on benchmarking agents across the axes moved to [Safety](/SAFETY.md), which now has three sections. The [README](/README.md) opens with safety, and the quick taste leads with the automated safety researchers before the heart attack.
-* **Creation**: Added a [safety page](/SAFETY.md) with one section, AI safety. It argues that we can't see the whole of what a model can do, and that testing every skill in every industry is hopeless, since capability leaps at a skill and a skill is a shape of problem. So the work is to map the landscape with the axes, map existing benchmarks onto it to find where we are blind, then build proxies of unsafe behaviour from harmless tasks of the same shape. The [README](/README.md) and [index](/index.md) link to it.
+* **Update**: Safety is now the main reason for the project, so Motivation became [Background](/BACKGROUND.md). It keeps the human stories, the hammer, the cardiologists and LTCM. Its section on overseeing agents moved to [Safety](/SAFETY.md#targeted-oversight) as Targeted oversight, so Safety now has two sections. Its section on benchmarking agents across the axes, with the specialist models Jev and Timestral, was cut to keep Safety on safety. The [README](/README.md) now opens with the goal of the repo, mapping AI capability and why that matters for safety, then gives the automated safety researchers as an example, then the heart attack under Rollout and oversight.
+* **Creation**: Added a [safety page](/SAFETY.md) with one section, Seeing what a model can do. It argues that we can't see the whole of what a model can do, and that testing every skill in every industry is hopeless, since capability leaps at a skill and a skill is a shape of problem. So the work is to map the landscape with the axes, map existing benchmarks onto it to find where we are blind, then build proxies of unsafe behaviour from harmless tasks of the same shape. The [README](/README.md) and [index](/index.md) link to it.
 
 ## 2026-11-30
 
@@ -11,7 +11,7 @@
 
 ## 2026-11-27
 
-* **Update**: The [quick taste](/README.md#a-quick-taste) gains an AI example. Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers on failures that each had a benchmark to score against. The UK AI Security Institute had [warned](https://arxiv.org/abs/2605.06390) that automation only works on "crisp" tasks, the easy end of [Verifiable vs unverifiable](/axes/verifiable-vs-unverifiable.md). Anthropic's paper says the same, and a later version changed its title from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures".
+* **Update**: The [quick taste](/README.md#an-example) gains an AI example. Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers on failures that each had a benchmark to score against. The UK AI Security Institute had [warned](https://arxiv.org/abs/2605.06390) that automation only works on "crisp" tasks, the easy end of [Verifiable vs unverifiable](/axes/verifiable-vs-unverifiable.md). Anthropic's paper says the same, and a later version changed its title from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures".
 
 ## 2026-11-23
 
