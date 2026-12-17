@@ -22,7 +22,7 @@ can tell what kind of expert a task needs.**
 
 This repo is an attempt to tease out the traits which underpin those frameworks. So we can build a joint consistent vocabulary.
 
-The hope is that it might also help map the spiky frontier of AI performance. We know agents are exceptionally good at some tasks and poor at others, but predicting which still seems like a dark art. If we can describe the shape of a problem, we can start to see which spikes it lines up with.
+The hope is that it might also help map the spiky frontier of AI performance. We know agents are exceptionally good at some tasks and poor at others, but predicting which still seems like a dark art. If we can describe the shape of a problem, we can start to see which spikes it lines up with. The same gap is a [safety](SAFETY.md) problem, and mapping benchmarks onto the axes could show where we aren't testing.
 
 ## A quick taste
 
@@ -77,6 +77,7 @@ Deciding whether to     delayed-feedback, unverifiable, explicit-know-how
 ```text
 README.md                    this page
 MOTIVATION.md                why the project exists, and what we mean by "problem blindness"
+SAFETY.md                    why we can't see all an AI model can do, and how the axes could help
 CONTRIBUTING.md              how to add, name and rename pages
 index.md                     the Open Knowledge Format index of the whole project
 log.md                       big changes, newest first

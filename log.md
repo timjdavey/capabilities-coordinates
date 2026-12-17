@@ -1,5 +1,9 @@
 # Update Log
 
+## 2026-12-17
+
+* **Creation**: Added a [safety page](/SAFETY.md) with one section, AI safety. It argues that we can't see the whole of what a model can do, and that testing every skill in every industry is hopeless, since capability leaps at a skill and a skill is a shape of problem. So the work is to map the landscape with the axes, map existing benchmarks onto it to find where we are blind, then build proxies of unsafe behaviour from harmless tasks of the same shape. The [README](/README.md) and [index](/index.md) link to it.
+
 ## 2026-11-30
 
 * **Update**: Added use case around oversight and pre-mortems.
