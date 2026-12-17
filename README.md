@@ -18,15 +18,19 @@ can tell what kind of expert a task needs.**
 
 ## What is this?
 
-[We've seen](BACKGROUND.md) experts and AI models tend to get good at one kind of problem then bring those tools to all problems they encounter. There's no one right method for every problem ([no free lunch](frameworks/1997-no-free-lunch.md)), so the first job is for us to break down what ways problems can differ. Then we can start to map what works for what problems. Economists, planners, psychologists and computer scientists have all come up with various frameworks for spotting differences based on their industry. But each in their own words and with no map.
+We can't see the whole of what an AI model can do. We only know it has a skill once someone builds a test for it, and testing every skill in every industry is hopeless. But capability tends to leap at a kind of problem, not at an industry. So if we can describe the shape of a problem, we can map which shapes we've tested, see where we're blind and match oversight to what's at stake. The [safety](SAFETY.md) page makes the full case.
+
+The same map could help with the spiky frontier of AI performance. We know agents are exceptionally good at some tasks and poor at others, but predicting which still seems like a dark art. Placing a task on the map would show which spikes it lines up with.
+
+It isn't only AI. [We've seen](BACKGROUND.md) experts tend to get good at one kind of problem then bring those tools to all problems they encounter. There's no one right method for every problem ([no free lunch](frameworks/1997-no-free-lunch.md)), so the first job is for us to break down what ways problems can differ. Then we can start to map what works for what problems. Economists, planners, psychologists and computer scientists have all come up with various frameworks for spotting differences based on their industry. But each in their own words and with no map.
 
 This repo is an attempt to tease out the traits which underpin those frameworks. So we can build a joint consistent vocabulary.
 
-The hope is that it might also help map the spiky frontier of AI performance. We know agents are exceptionally good at some tasks and poor at others, but predicting which still seems like a dark art. If we can describe the shape of a problem, we can start to see which spikes it lines up with. The same gap is a [safety](SAFETY.md) problem, and mapping benchmarks onto the axes could show where we aren't testing.
-
 ## A quick taste
 
-Treating a heart attack is two problems in one task.
+In 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers at training out failures like deception and sycophancy, because each failure had a benchmark to score against. The UK AI Security Institute had [already warned](https://arxiv.org/abs/2605.06390) that this only works on "crisp" tasks, where success is [verifiable](axes/verifiable-vs-unverifiable.md), and that most safety work isn't like that. Anthropic's paper agrees, "Without benchmarks, AARs have nothing to hill-climb against", and its title went from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures". This is likely true for more axes than just verifiability.
+
+People fall into the same trap. Treating a heart attack is two problems in one task.
 
 | Axis | Putting in the stent | Deciding whether to |
 |---|---|---|
@@ -34,9 +38,7 @@ Treating a heart attack is two problems in one task.
 | [Verifiable vs unverifiable](axes/verifiable-vs-unverifiable.md) | **Verifiable.** The scan shows whether blood flows | **Unverifiable.** You can't check whether this patient would have lived without it |
 | [Explicit vs tacit know-how](axes/explicit-vs-tacit-know-how.md) | **Tacit.** The skill lives in trained hands | **Explicit.** Trial data and risk scores can be written down |
 
-We've seen cardiologists trained to trust their gut on the procedure brought the same gut to the decision, and their patients did worse for it. The [motivation](BACKGROUND.md#problem-blindness) tells the full story.
-
-Also in 2026 Anthropic's [automated safety researchers](https://arxiv.org/abs/2608.28945) beat human researchers at training out failures like deception and sycophancy, because each failure had a benchmark to score against. The UK AI Security Institute had [already warned](https://arxiv.org/abs/2605.06390) that this only works on "crisp" tasks, where success is [verifiable](axes/verifiable-vs-unverifiable.md), and that most safety work isn't like that. Anthropic's paper agrees, "Without benchmarks, AARs have nothing to hill-climb against", and its title went from "reliably mitigate alignment failures" to "mitigate well-characterized alignment failures". This is likely true for more axes than just verifiability.
+We've seen cardiologists trained to trust their gut on the procedure brought the same gut to the decision, and their patients did worse for it. The [background](BACKGROUND.md#problem-blindness) tells the full story.
 
 ## Why the vocabulary needs pinning down
 
@@ -76,8 +78,8 @@ Deciding whether to     delayed-feedback, unverifiable, explicit-know-how
 
 ```text
 README.md                    this page
-BACKGROUND.md                why the project exists, and what we mean by "problem blindness"
-SAFETY.md                    why we can't see all an AI model can do, and how the axes could help
+SAFETY.md                    why the project exists: we can't see all an AI model can do, and how the axes could help
+BACKGROUND.md                where the project came from, and what we mean by "problem blindness"
 CONTRIBUTING.md              how to add, name and rename pages
 index.md                     the Open Knowledge Format index of the whole project
 log.md                       big changes, newest first
@@ -109,7 +111,7 @@ In 2025 [METR](https://arxiv.org/abs/2503.14499) scored its tasks on 16 "messine
 
 We'd like to run the same kind of test with these axes. So far we pulled together a [scratch proof of concept](experiments/metr/README.md). However, note this was built by Claude and it has not been reviewed by a human in depth yet. So please don't put much trust in its results or its design. This is still at the idea stage, and a fuller, properly reviewed study is planned very soon.
 
-By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks.
+By pinning these axes down, we can also create a structured catalog for automated pre-mortems. Right now building a good checks or processes comes from learning or tacit knowledge. More structure helps AI and humans predict unintended consequences, which improves the safety of deploys and our checks. [Overseeing agents](SAFETY.md#overseeing-agents) says more.
 
 ## Licence
 

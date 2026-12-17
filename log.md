@@ -2,6 +2,7 @@
 
 ## 2026-12-17
 
+* **Update**: Safety is now the main reason for the project, so Motivation became [Background](/BACKGROUND.md). It keeps the human stories, the hammer, the cardiologists and LTCM. Its sections on overseeing agents and on benchmarking agents across the axes moved to [Safety](/SAFETY.md), which now has three sections. The [README](/README.md) opens with safety, and the quick taste leads with the automated safety researchers before the heart attack.
 * **Creation**: Added a [safety page](/SAFETY.md) with one section, AI safety. It argues that we can't see the whole of what a model can do, and that testing every skill in every industry is hopeless, since capability leaps at a skill and a skill is a shape of problem. So the work is to map the landscape with the axes, map existing benchmarks onto it to find where we are blind, then build proxies of unsafe behaviour from harmless tasks of the same shape. The [README](/README.md) and [index](/index.md) link to it.
 
 ## 2026-11-30

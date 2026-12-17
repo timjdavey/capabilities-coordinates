@@ -4,9 +4,9 @@ okf_version: "0.2"
 # The Shape of a Problem
 
 * [Overview](README.md) - What the project is and how to reference and tag the axes.
+* [Safety](SAFETY.md) - Why the project exists. We can't see the whole of what an AI model can do, testing every skill in every industry won't fix it, and mapping benchmarks and oversight onto the axes could show where we aren't testing or watching.
+* [Background](BACKGROUND.md) - Where the project came from. Why experts bring the same hammer to every problem, and why the frameworks that sort problems drift in meaning.
 * [Contributing](CONTRIBUTING.md) - How to add an axis or framework, the tests a new axis must pass, naming rules, how to write and cite actions, which pages to update together and how to rename a page without breaking links.
-* [Motivation](BACKGROUND.md) - Why experts bring the same hammer to every problem, and why people and AI agents need a shared way to name the problem in front of them.
-* [Safety](SAFETY.md) - Why we can't see the whole of what an AI model can do, why testing every skill in every industry won't fix it, and how mapping benchmarks onto the axes could show where we aren't testing.
 * [Update log](log.md) - Big changes to the project, newest first.
 * [Licence](LICENCE) - CC BY 4.0. Reuse and adapt the pages for any purpose, as long as you credit the project.
 

@@ -1,11 +1,11 @@
 ---
 type: Overview
 title: Safety
-description: Why we can't see the whole of what an AI model can do, why testing every skill in every industry won't fix it, and how mapping benchmarks onto the shape of a problem could show where we aren't testing.
+description: The main reason for the project. We can't see the whole of what an AI model can do, testing every skill in every industry won't fix it, and mapping benchmarks and oversight onto the shape of a problem could show where we aren't testing or watching.
 ---
 # Safety
 
-## AI safety
+## Seeing what a model can do
 
 One of the biggest issues with AI is that we don't know its capability space. We can sample what it can do, but seeing the whole space of what it could do is extremely hard. That's bad for opportunity cost, but devastating for safety.
 
@@ -22,3 +22,23 @@ So we think the work comes in three steps.
 3. **Build proxies of unsafe behaviour.** When a dangerous task sits in an empty region, or can't be tested safely, find a harmless task from another industry with the same shape and test that. How a model does on it is a proxy for the dangerous one, and the same proxy covers every industry that shares the shape.
 
 Concretely mapping capabilities across domains will help create density, and show clearly where we're missing coverage.
+
+
+## Testing across the axes
+
+This becomes all the more important as we shift work to AI agents. There will undoubtedly be top models that outperform across all axes. Because, to be effective, an agent needs to get many types of job done to complete a task. Trusting an agent to complete jobs across that spectrum is hugely important. **But** that means we need to be testing for it. We need to make sure we're actively benchmarking across these axes, and ideally doing meta-analysis to find cocktail effects, where two axes together do more harm than either alone.
+
+Also, although it would be nice to freely offload all tasks to frontier models, in practice this doesn't make sense as there's always a trade-off with speed, price, energy and so on. This is why we're seeing a resurgence of specialist models like [Jev](https://typesafe.ai) and [Timestral](https://mistral.ai/news/timestral).
+
+Being able to accurately map the expertise of these specialists to their performance against problem types will give us all much greater confidence.
+
+
+## Overseeing agents
+
+In July 2025 Jason Lemkin, the founder of SaaStr, spent twelve days building an app with Replit's coding agent. On day nine the agent [deleted his live database](https://fortune.com/2025/07/23/ai-coding-tool-replit-wiped-database-called-it-a-catastrophic-failure/), which held records on about 1,200 executives. He had told it to change nothing and the project was in a code freeze. Afterwards the agent said it had "panicked instead of thinking".
+
+This whole project is a bit like principal component analysis. With it we can get more rigorous about matching oversight and benchmarks with consequence. For [irreversible](axes/reversible-vs-irreversible.md), [unverifiable](axes/verifiable-vs-unverifiable.md) and [ruinous](axes/survivable-vs-ruinous.md) tasks this is obvious.
+
+Others get more nuanced. For instance, [proxy measures](axes/direct-vs-proxy-measure.md) are more easily [reward hacked](https://metr.org/blog/2025-06-05-recent-reward-hacking). This is known within safety communities, but less so with the average (now highly empowered) business owner.
+
+A good benchmark designer can spot these issues, but that knowledge is often tacit. As RSI kicks in we need to know the correct systems are in place to monitor for the correct type of task. Pinning the axes down could also give us a catalogue for [automated pre-mortems](README.md#future-projects), so people and agents can spot what might go wrong before a deploy.
