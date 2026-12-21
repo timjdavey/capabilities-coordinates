@@ -63,7 +63,7 @@ Dörner's simulated towns were hard because their variables were many, linked, h
 | [Reductionist vs holistic](../axes/reductionist-vs-holistic.md) | Environment, Interacts | It is the column's own question. |
 | [Forgiving vs exacting](../axes/forgiving-vs-exacting.md) | No home | It asks how far a small change moves the result, and no column asks about sensitivity. |
 | [Tractable vs intractable options](../axes/tractable-vs-intractable-options.md) | Actions, Big (moves from Environment) | There are too many options to try, and options are the moves you can make. |
-| [Risk vs Knightian uncertainty](../axes/risk-vs-knightian-uncertainty.md) | No home | It asks whether you can put odds on outcomes, which is VUCA's uncertainty, and no column carries that. |
+| [Risk vs Knightian uncertainty](../axes/risk-vs-knightian-uncertainty.md) | No home | It asks whether you can put odds on outcomes, which no column asks. |
 | [Reducible vs irreducible uncertainty](../axes/reducible-vs-irreducible-uncertainty.md) | Information, See | It asks whether the hidden facts can be seen at all. |
 | [Known vs unknown unknowns](../axes/known-vs-unknown-unknowns.md) | Information, See | You can't see the missing fact because nobody knows to look for it. |
 | [Foreseeable vs unforeseeable outcomes](../axes/foreseeable-vs-unforeseeable-outcomes.md) | No home | It asks whether you can list what might happen, not whether you can see what is there. |
@@ -81,7 +81,7 @@ Dörner's simulated towns were hard because their variables were many, linked, h
 | [Reversible vs irreversible](../axes/reversible-vs-irreversible.md) | Actions, Undo | It is the column's own question. |
 | [Yours to fix vs needs others to change](../axes/yours-to-fix-vs-needs-others-to-change.md) | Actions, Others | The fix rests with other people. |
 | [Ample time vs time pressure](../axes/ample-time-vs-time-pressure.md) | Actions, Moves | The situation moves on before you can act. |
-| [Well vs ill-structured](../axes/well-vs-ill-structured.md) | No home | Working out what the problem is fits VUCA's ambiguity, which no column carries. |
+| [Well vs ill-structured](../axes/well-vs-ill-structured.md) | No home | It asks whether you know what the problem is, which no column asks. |
 | [Convergent vs divergent](../axes/convergent-vs-divergent.md) | No home | It asks whether good answers differ in kind, which no column asks. |
 | [Single objective vs trade-offs](../axes/single-objective-vs-trade-offs.md) | Performance, Interacts | The goals push on each other, so you can't meet them one at a time. |
 | [Shared vs contested values](../axes/shared-vs-contested-values.md) | Performance, Others | Other people rank the results differently. |
@@ -139,7 +139,7 @@ Two axes straddle.
 
 Fourteen axes have no home. They fall into four families the columns never ask about.
 
-- **Odds and outcomes**, VUCA's uncertainty and ambiguity: Knightian uncertainty, Unforeseeable outcomes and Ill-structured.
+- **Odds and outcomes**: Knightian uncertainty, Unforeseeable outcomes and Ill-structured.
 - **The shape of the goal**: Divergent, Optimising, Unequal error costs, No-win and Exacting landscape.
 - **How much you have to go on**: Scarce data, Low base rate, Invented options and Single bet.
 - **The solver's know-how**: Tacit know-how and Novel to the solver.
@@ -152,6 +152,6 @@ Every other placed axis stays in its own row, so the groups hold up well against
 
 ## Verdict
 
-It fails as a full test. Fourteen axes have no home, which is more than a quarter of the set. The straddles are few, only two, and the empty cells read as real questions. Four of them are untested leads and none is nonsense. But the seven sources describe a hard world. They don't describe a hard goal, a hard bet or a hard solver. Dörner's list had many goals and VUCA had uncertainty and ambiguity, and the columns dropped both.
+It fails as a full test. Fourteen axes have no home, which is more than a quarter of the set. The straddles are few, only two, and the empty cells read as real questions. Four of them are untested leads and none is nonsense. But the seven sources describe a hard world. They don't describe a hard goal, a hard bet or a hard solver. Dörner's list had many goals, and the columns dropped them.
 
 What it sees that the groups don't is families that run across them. The Others column gathers seven axes from all five groups, from Adversarial in the world to Accountable choice in the solver. The Undo column gathers four from four groups: Tipping point, Live only, Irreversible and Ruinous. The sets keep each of these apart, so nobody checking a problem asks "who else is in it?" or "can I get another go?" once across the whole list. The See column also shows that the Evidence set is mostly one question with three parts: can you see the state, the causes or the results.

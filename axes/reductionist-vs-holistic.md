@@ -13,6 +13,8 @@ sources:
     title: Near decomposability
   - resource: /frameworks/1974-messes.md
     title: Messes
+  - resource: /frameworks/1987-vuca.md
+    title: VUCA
   - resource: /frameworks/1989-complex-problem-solving.md
     title: Complex problem solving
   - resource: /frameworks/2002-simple-complicated-and-complex.md
@@ -36,7 +38,7 @@ Can you split the problem into parts, solve each one on its own and put them bac
 - Map the strong links before you split the work, and give each link that crosses a split an owner. NASA lost its Mars Climate Orbiter in 1999 because one team's software gave imperial units and the team using it expected metric. [1, 2]
 - Watch for one part's gain turning into another's loss. Track a measure for the whole as well as one for each part. [3]
 - Give the whole problem to one person or small team, and design from what the whole should be. A chain of specialists cuts the problem where it doesn't split, as a patient with several conditions passed from one consultant to the next can find. [2, 3]
-- Change one part at a time and retest the whole. In a holistic problem a small fix can break something far away. [2, 4, 5]
+- Change one part at a time and retest the whole. In a holistic problem a small fix can break something far away. [2, 5, 6]
 
 ## Correlated with
 
@@ -57,6 +59,8 @@ Can you split the problem into parts, solve each one on its own and put them bac
 
 [3] [Messes](../frameworks/1974-messes.md)
 
-[4] [Complex problem solving](../frameworks/1989-complex-problem-solving.md)
+[4] [VUCA](../frameworks/1987-vuca.md)
 
-[5] [Simple, complicated and complex](../frameworks/2002-simple-complicated-and-complex.md)
+[5] [Complex problem solving](../frameworks/1989-complex-problem-solving.md)
+
+[6] [Simple, complicated and complex](../frameworks/2002-simple-complicated-and-complex.md)

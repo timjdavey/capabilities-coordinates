@@ -1,5 +1,9 @@
 # Update Log
 
+## 2026-12-21
+
+* **Update**: [VUCA](/frameworks/1987-vuca.md) now feeds four axes, one for each word. It fed only [Durable vs perishable lessons](/axes/durable-vs-perishable-lessons.md), for volatility, though the page says the four words name four separate kinds of hard. The other three follow the definitions in Bennett and Lemoine's 2014 paper. Uncertainty is a lack of knowledge that more information reduces, so it feeds [Reducible vs irreducible uncertainty](/axes/reducible-vs-irreducible-uncertainty.md). Complexity is many interconnected parts, so it feeds [Reductionist vs holistic](/axes/reductionist-vs-holistic.md). Ambiguity is not knowing cause and effect, with no precedent to go on, so it feeds [Transparent vs opaque causes](/axes/transparent-vs-opaque-causes.md). [Sources of difficulty](/grid/sources-of-difficulty.md) had read uncertainty as unknown odds and ambiguity as not knowing what the problem is, so its wording is corrected. No axis moves on the grid.
+
 ## 2026-12-17
 
 * **Update**: Renamed the project from The Shape of a Problem to Capability Coordinates, and the repo to `capabilities-coordinates`. Safety is now the main reason for the project, and the [README](/README.md) calls the axes a coordinate system for capabilities, so the name follows. "The shape of a problem" stays in the prose, where it says what the axes measure. The licence credit points at the new repo.

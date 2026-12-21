@@ -11,6 +11,8 @@ sources:
     title: Decision strategies matrix
   - resource: /frameworks/1984-normal-accidents.md
     title: Normal accidents
+  - resource: /frameworks/1987-vuca.md
+    title: VUCA
   - resource: /frameworks/1990-detail-vs-dynamic-complexity.md
     title: Detail vs dynamic complexity
   - resource: /frameworks/1995-task-environment-properties.md
@@ -33,16 +35,16 @@ Even when you can see every part, can you follow how one thing leads to another 
 ## Actions
 
 **Transparent causes**: Model the mechanism.
-- Write the known cause and effect into your rules. An engineer sizing a beam works from the physics, not from a pile of past beams that held. [1, 5, 6]
-- Fix faults by following the chain. When something goes wrong you can trace it to the step that failed, as an electrician does along a circuit. [2, 6]
-- Repeat what worked. When the parts behave the same each time, a solution carries over. NASA landed on the moon five more times after Apollo 11. [8]
+- Write the known cause and effect into your rules. An engineer sizing a beam works from the physics, not from a pile of past beams that held. [1, 6, 7]
+- Fix faults by following the chain. When something goes wrong you can trace it to the step that failed, as an electrician does along a circuit. [2, 7]
+- Repeat what worked. When the parts behave the same each time, a solution carries over. NASA landed on the moon five more times after Apollo 11. [9]
 
 **Opaque causes**: Don't trust explanations, trust experiments.
-- Treat any story of why as a guess. An expert's account of why sales fell, or a model's account of its own answer, will sound right and may be wrong. [3, 6]
-- Change one thing at a time, and wait long enough to see what it did. Then grow what works and drop what doesn't. [3, 5, 6, 8]
-- Use patterns to predict, but test a claim about cause before you act on it. A falling barometer predicts rain well, yet pushing its needle down won't bring rain. [7]
+- Treat any story of why as a guess. An expert's account of why sales fell, or a model's account of its own answer, will sound right and may be wrong. [4, 7]
+- Change one thing at a time, and wait long enough to see what it did. Then grow what works and drop what doesn't. [3, 4, 6, 7, 9]
+- Use patterns to predict, but test a claim about cause before you act on it. A falling barometer predicts rain well, yet pushing its needle down won't bring rain. [8]
 - When experts disagree on what causes what, weigh the evidence together and don't split the difference. Splitting it gives a plan that matches neither view of the facts. [1]
-- Expect a fix to have side effects. The US Forest Service ruled in 1935 that every fire be under control by the next morning, and the dead wood that piled up made later fires burn hotter. [2, 3]
+- Expect a fix to have side effects. The US Forest Service ruled in 1935 that every fire be under control by the next morning, and the dead wood that piled up made later fires burn hotter. [2, 4]
 
 ## Correlated with
 
@@ -61,14 +63,16 @@ Even when you can see every part, can you follow how one thing leads to another 
 
 [2] [Normal accidents](../frameworks/1984-normal-accidents.md)
 
-[3] [Detail vs dynamic complexity](../frameworks/1990-detail-vs-dynamic-complexity.md)
+[3] [VUCA](../frameworks/1987-vuca.md)
 
-[4] [Task environment properties](../frameworks/1995-task-environment-properties.md)
+[4] [Detail vs dynamic complexity](../frameworks/1990-detail-vs-dynamic-complexity.md)
 
-[5] [Stacey matrix](../frameworks/1996-stacey-matrix.md)
+[5] [Task environment properties](../frameworks/1995-task-environment-properties.md)
 
-[6] [Cynefin](../frameworks/1999-cynefin.md)
+[6] [Stacey matrix](../frameworks/1996-stacey-matrix.md)
 
-[7] [Ladder of causation](../frameworks/2000-ladder-of-causation.md)
+[7] [Cynefin](../frameworks/1999-cynefin.md)
 
-[8] [Simple, complicated and complex](../frameworks/2002-simple-complicated-and-complex.md)
+[8] [Ladder of causation](../frameworks/2000-ladder-of-causation.md)
+
+[9] [Simple, complicated and complex](../frameworks/2002-simple-complicated-and-complex.md)
