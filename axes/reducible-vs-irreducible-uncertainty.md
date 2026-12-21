@@ -13,6 +13,8 @@ sources:
     title: Funnel experiment
   - resource: /frameworks/1986-uncertainty-vs-equivocality.md
     title: Uncertainty vs equivocality
+  - resource: /frameworks/1987-vuca.md
+    title: VUCA
   - resource: /frameworks/1989-complex-problem-solving.md
     title: Complex problem solving
   - resource: /frameworks/1995-task-environment-properties.md
@@ -36,16 +38,16 @@ Three kinds of doubt are irreducible. Some is pure chance, like the next roll of
 
 **Reducible uncertainty**: Go and get the data.
 - Ask the questions that narrow things down. A check on what you already know buys little, so a mechanic tests the parts they can't yet rule out. [3]
-- Ask the people who might know before acting. A builder who asks where the pipes run settles what no amount of guessing could. [1, 4]
+- Ask the people who might know before acting. A builder who asks where the pipes run settles what no amount of guessing could. [1, 4, 5]
 - Take several readings before you act on one. A fact that holds still can still reach you through a noisy instrument, and any one reading may sit some way off. Deming's funnel shows that correcting after every reading widens the spread, while pooled readings close in on the fact. [2]
-- Keep track of what you believe about the hidden facts. Update it as each new clue comes in, like a card player working out who holds the ace as the cards fall. [5]
-- Say what you can't see. A gap you name can be researched or planned round, and one you hide can't. [7]
-- Judge your method on cases with some evidence missing, not only on complete ones. A method tested where everything is in view can look brilliant, then fail on real cases. [5]
+- Keep track of what you believe about the hidden facts. Update it as each new clue comes in, like a card player working out who holds the ace as the cards fall. [6]
+- Say what you can't see. A gap you name can be researched or planned round, and one you hide can't. [8]
+- Judge your method on cases with some evidence missing, not only on complete ones. A method tested where everything is in view can look brilliant, then fail on real cases. [6]
 
 **Irreducible uncertainty**: Stop paying for more data and hedge instead.
-- Give odds or a range, not a single answer. Where chance plays a part, one answer claims a certainty nobody has. [5]
-- Make the decision cope with either result instead of staking it on one. Where you can, back several options at once, as under [Diversifiable vs single bet](diversifiable-vs-single-bet.md). [7]
-- Check where the doubt comes from. If it hangs on a choice nobody has made yet, no data will settle it, so think about what the people choosing want. [6, 8]
+- Give odds or a range, not a single answer. Where chance plays a part, one answer claims a certainty nobody has. [6]
+- Make the decision cope with either result instead of staking it on one. Where you can, back several options at once, as under [Diversifiable vs single bet](diversifiable-vs-single-bet.md). [8]
+- Check where the doubt comes from. If it hangs on a choice nobody has made yet, no data will settle it, so think about what the people choosing want. [7, 9]
 - Where people read the same facts in different ways, get them in a room to argue it out. Another study only hands each side more proof of its own view. [3]
 
 ## Correlated with
@@ -70,12 +72,14 @@ Three kinds of doubt are irreducible. Some is pure chance, like the next roll of
 
 [3] [Uncertainty vs equivocality](../frameworks/1986-uncertainty-vs-equivocality.md)
 
-[4] [Complex problem solving](../frameworks/1989-complex-problem-solving.md)
+[4] [VUCA](../frameworks/1987-vuca.md)
 
-[5] [Task environment properties](../frameworks/1995-task-environment-properties.md)
+[5] [Complex problem solving](../frameworks/1989-complex-problem-solving.md)
 
-[6] [Puzzles vs mysteries](../frameworks/2001-puzzles-vs-mysteries.md)
+[6] [Task environment properties](../frameworks/1995-task-environment-properties.md)
 
-[7] [Known and unknown unknowns](../frameworks/2002-known-and-unknown-unknowns.md)
+[7] [Puzzles vs mysteries](../frameworks/2001-puzzles-vs-mysteries.md)
 
-[8] [Levels of uncertainty](../frameworks/2003-levels-of-uncertainty.md)
+[8] [Known and unknown unknowns](../frameworks/2002-known-and-unknown-unknowns.md)
+
+[9] [Levels of uncertainty](../frameworks/2003-levels-of-uncertainty.md)
